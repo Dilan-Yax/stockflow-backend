@@ -4,6 +4,13 @@
 # Build output
 /dist
 /build
+*.tsbuildinfo
+
+# Agent/CLI helper directories
+/.agents
+/.claude
+AGENTS.md
+CLAUDE.md
 
 # Environment variables (secrets)
 .env
